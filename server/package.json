@@ -1,0 +1,5 @@
+{
+  "name": "secure-auth-backend",
+  "private": true,
+  "type": "commonjs"
+}
