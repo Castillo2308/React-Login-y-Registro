@@ -1,4 +1,4 @@
-# Secure Auth System (Login/Registro + Landing mínima)
+# React,Login y Registro
 
 Aplicación full-stack con autenticación JWT:
 - Frontend: React + TypeScript + Vite + Tailwind CSS
